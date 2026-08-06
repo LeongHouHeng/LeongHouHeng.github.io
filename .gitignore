@@ -1,0 +1,6 @@
+.DS_Store
+dist/
+*.tar.gz
+
+# Local-only tool config; this repo is public.
+.claude/settings.local.json
