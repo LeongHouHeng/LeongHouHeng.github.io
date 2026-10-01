@@ -350,6 +350,10 @@ button {
   font-size: 0.85rem;
 }
 
+.footer-inner .footer-email {
+  margin-top: 8px;
+}
+
 .footer-inner .footer-name {
   margin-bottom: 3px;
   color: var(--text);
