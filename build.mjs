@@ -15,13 +15,10 @@ const siteUrl = (process.env.SITE_URL || "https://leonghouheng.github.io").repla
 // ---------------------------------------------------------------------------
 // Search engine indexing.
 //
-// false (default) keeps the noindex meta tag in the build, which asks Google
-// and Bing to leave the site out of their results. The site is still publicly
-// reachable by URL — this hides it from search, it does not make it private.
-//
-// To let the site be found, flip this to true and push. Nothing else to change.
+// Set to true to remove the template's noindex tag from both builds.
+// Set to false to ask search engines to leave the public site out of results.
 // ---------------------------------------------------------------------------
-const SEARCHABLE = false;
+const SEARCHABLE = true;
 
 const searchable = process.env.SEARCHABLE
   ? process.env.SEARCHABLE === "true"
